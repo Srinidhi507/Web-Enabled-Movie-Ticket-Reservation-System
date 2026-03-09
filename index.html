@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TicketBook - Movie Ticket Reservation</title>
+  <link rel="stylesheet" href="movie.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Ticket<span>Book</span></div>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#theatres">Theatres</a>
+      <a href="#booking">Book Tickets</a>
+      <a href="#food">Food</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="location">📍 Hyderabad</div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for movies, cinemas and more" />
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <p class="tag">Online Movie Booking Platform</p>
+        <h1>Book Tickets for Your Favorite Movies Instantly</h1>
+        <p class="hero-text">
+          Reserve seats, choose show timings, order food, and enjoy a colorful
+          online cinema booking experience with TicketBook.
+        </p>
+        <div class="hero-buttons">
+          <a href="#movies" class="btn primary-btn">Explore Movies</a>
+          <a href="#booking" class="btn secondary-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-poster-card">
+          <img
+            src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80"
+            alt="Movie Poster"
+          />
+          <div class="poster-info">
+            <h3>Now Showing</h3>
+            <p>Action • Drama • Adventure</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-strip">
+    <div class="quick-box">
+      <h4>50+ Movies</h4>
+      <p>Latest movies and trending shows</p>
+    </div>
+    <div class="quick-box">
+      <h4>Easy Seat Allocation</h4>
+      <p>Select seats visually in seconds</p>
+    </div>
+    <div class="quick-box">
+      <h4>Snacks Ordering</h4>
+      <p>Add popcorn, drinks and more</p>
+    </div>
+    <div class="quick-box">
+      <h4>Instant Confirmation</h4>
+      <p>Fast and user-friendly booking flow</p>
+    </div>
+  </section>
+
+  <section class="movies-section" id="movies">
+    <div class="section-heading">
+      <h2>Now Showing in Hyderabad</h2>
+      <p>Choose a movie to continue your booking</p>
+    </div>
+
+    <div class="movie-grid" id="movieGrid">
+      <div class="movie-card active" data-movie="Leo" data-genre="Action, Thriller" data-language="Tamil" data-rating="8.6">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="Leo">
+        <div class="movie-card-content">
+          <h3>Leo</h3>
+          <p>Tamil • Action, Thriller</p>
+          <span>⭐ 8.6/10</span>
+        </div>
+      </div>
+
+      <div class="movie-card" data-movie="Jawan" data-genre="Action, Drama" data-language="Hindi" data-rating="8.4">
+        <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=900&q=80" alt="Jawan">
+        <div class="movie-card-content">
+          <h3>Jawan</h3>
+          <p>Hindi • Action, Drama</p>
+          <span>⭐ 8.4/10</span>
+        </div>
+      </div>
+
+      <div class="movie-card" data-movie="Salaar" data-genre="Action, Mass" data-language="Telugu" data-rating="8.8">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=80" alt="Salaar">
+        <div class="movie-card-content">
+          <h3>Salaar</h3>
+          <p>Telugu • Action, Mass</p>
+          <span>⭐ 8.8/10</span>
+        </div>
+      </div>
+
+      <div class="movie-card" data-movie="Hi Nanna" data-genre="Romance, Drama" data-language="Telugu" data-rating="8.2">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=900&q=80" alt="Hi Nanna">
+        <div class="movie-card-content">
+          <h3>Hi Nanna</h3>
+          <p>Telugu • Romance, Drama</p>
+          <span>⭐ 8.2/10</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="theatre-section" id="theatres">
+    <div class="section-heading">
+      <h2>Select Theatre & Show Time</h2>
+      <p>Pick your preferred theatre and timing</p>
+    </div>
+
+    <div class="theatre-layout">
+      <div class="theatre-card">
+        <h3>PVR Cinemas - Hyderabad Central</h3>
+        <p>Luxury screens • Dolby sound • Recliner seats</p>
+        <div class="show-timings">
+          <button class="time-btn active-time">10:00 AM</button>
+          <button class="time-btn">1:30 PM</button>
+          <button class="time-btn">4:30 PM</button>
+          <button class="time-btn">7:45 PM</button>
+        </div>
+      </div>
+
+      <div class="theatre-card">
+        <h3>INOX - Forum Mall</h3>
+        <p>Premium experience • Central location</p>
+        <div class="show-timings">
+          <button class="time-btn">11:15 AM</button>
+          <button class="time-btn">2:15 PM</button>
+          <button class="time-btn">5:30 PM</button>
+          <button class="time-btn">9:00 PM</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking-section" id="booking">
+    <div class="section-heading">
+      <h2>Booking Form</h2>
+      <p>Complete your movie reservation</p>
+    </div>
+
+    <div class="booking-form-card">
+      <div class="form-grid">
+        <div class="input-group">
+          <label>Selected Movie</label>
+          <input type="text" id="movieName" value="Leo" readonly>
+        </div>
+
+        <div class="input-group">
+          <label>Language</label>
+          <input type="text" id="movieLanguage" value="Tamil" readonly>
+        </div>
+
+        <div class="input-group">
+          <label>Select Date</label>
+          <input type="date" id="showDate">
+        </div>
+
+        <div class="input-group">
+          <label>Select Time</label>
+          <input type="text" id="selectedTime" value="10:00 AM" readonly>
+        </div>
+
+        <div class="input-group">
+          <label>Number of Tickets</label>
+          <input type="number" id="ticketCount" min="1" max="8" value="2">
+        </div>
+
+        <div class="input-group">
+          <label>Theatre</label>
+          <select id="theatreSelect">
+            <option>PVR Cinemas - Hyderabad Central</option>
+            <option>INOX - Forum Mall</option>
+            <option>AMB Cinemas</option>
+            <option>Cinepolis - Manjeera</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-buttons">
+        <button id="resetForm" class="btn reset-btn">Reset Form</button>
+        <button id="proceedToSeats" class="btn proceed-btn">Proceed to Seat Selection</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="seat-section">
+    <div class="section-heading">
+      <h2>Seat Allocation</h2>
+      <p>Select seats according to the number of tickets</p>
+    </div>
+
+    <div class="seat-card">
+      <div class="screen">SCREEN THIS WAY</div>
+
+      <div class="seat-legend">
+        <div><span class="legend available"></span> Available</div>
+        <div><span class="legend selected"></span> Selected</div>
+        <div><span class="legend occupied"></span> Occupied</div>
+      </div>
+
+      <div class="seats-container" id="seatsContainer"></div>
+
+      <div class="seat-buttons">
+        <button id="clearSeats" class="btn clear-btn">Clear Seat Selection</button>
+      </div>
+  </section>
+
+  <section class="food-section" id="food">
+    <div class="section-heading">
+      <h2>Order Food & Beverages</h2>
+      <p>Add your favorite snacks to the booking</p>
+    </div>
+
+    <div class="food-grid">
+      <div class="food-card">
+        <div class="food-icon">🍿</div>
+        <h3>Popcorn</h3>
+        <p>₹150</p>
+        <input type="number" min="0" value="0" class="food-qty" data-name="Popcorn" data-price="150">
+      </div>
+
+      <div class="food-card">
+        <div class="food-icon">🥤</div>
+        <h3>Soft Drink</h3>
+        <p>₹100</p>
+        <input type="number" min="0" value="0" class="food-qty" data-name="Soft Drink" data-price="100">
+      </div>
+
+      <div class="food-card">
+        <div class="food-icon">🍔</div>
+        <h3>Burger</h3>
+        <p>₹180</p>
+        <input type="number" min="0" value="0" class="food-qty" data-name="Burger" data-price="180">
+      </div>
+
+      <div class="food-card">
+        <div class="food-icon">🍟</div>
+        <h3>Fries</h3>
+        <p>₹120</p>
+        <input type="number" min="0" value="0" class="food-qty" data-name="Fries" data-price="120">
+      </div>
+
+      <div class="food-card">
+        <div class="food-icon">🌮</div>
+        <h3>Nachos</h3>
+        <p>₹160</p>
+        <input type="number" min="0" value="0" class="food-qty" data-name="Nachos" data-price="160">
+      </div>
+
+      <div class="food-card">
+        <div class="food-icon">🍫</div>
+        <h3>Chocolate</h3>
+        <p>₹90</p>
+        <input type="number" min="0" value="0" class="food-qty" data-name="Chocolate" data-price="90">
+      </div>
+    </div>
+  </section>
+
+  <section class="summary-section">
+    <div class="section-heading">
+      <h2>Booking Summary</h2>
+      <p>Review your order before confirmation</p>
+    </div>
+
+    <div class="summary-card">
+      <div class="summary-grid">
+        <div class="summary-item"><strong>Movie:</strong> <span id="summaryMovie">Leo</span></div>
+        <div class="summary-item"><strong>Language:</strong> <span id="summaryLanguage">Tamil</span></div>
+        <div class="summary-item"><strong>Date:</strong> <span id="summaryDate">-</span></div>
+        <div class="summary-item"><strong>Time:</strong> <span id="summaryTime">10:00 AM</span></div>
+        <div class="summary-item"><strong>Theatre:</strong> <span id="summaryTheatre">PVR Cinemas - Hyderabad Central</span></div>
+        <div class="summary-item"><strong>Tickets:</strong> <span id="summaryTickets">2</span></div>
+        <div class="summary-item full"><strong>Seats:</strong> <span id="summarySeats">None</span></div>
+        <div class="summary-item full"><strong>Food:</strong> <span id="summaryFood">None</span></div>
+      </div>
+
+      <div class="bill-box">
+        <p>Ticket Cost: ₹<span id="ticketCost">400</span></p>
+        <p>Food Cost: ₹<span id="foodCost">0</span></p>
+        <p>Convenience Fee: ₹<span id="feeCost">50</span></p>
+        <h3>Total Amount: ₹<span id="totalCost">450</span></h3>
+      </div>
+
+      <button id="confirmBooking" class="btn confirm-btn">Confirm Booking</button>
+      <div id="confirmationMessage" class="confirmation-message"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">Ticket<span>Book</span></div>
+    <p>Your colorful movie ticket reservation website for project expo.</p>
+  </footer>
+
+  <script src="movie.js"></script>
+</body>
+</html>
